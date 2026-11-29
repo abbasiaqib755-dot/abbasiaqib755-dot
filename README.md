@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Aqib Rafi 👋
 
-<!--
-**abbasiaqib755-dot/abbasiaqib755-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer (PHP / Laravel / Python / React / Flutter) from Islamabad, Pakistan.
+I build SaaS products, CRMs and AI-powered tools for businesses.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI Voice Calling Platform**: AI phone agents that make and answer calls, run campaigns, book appointments, live-transfer to humans and sync leads to a CRM (Laravel, Python, Twilio, real-time speech AI).
+- **BuildOS**: SaaS CRM for construction companies with AI cost estimation from drawings (Laravel, React, TypeScript).
+- **Broker CRM Portal**: multi-role portal for brokers to submit and track deals, documents and messages (PHP, MySQL).
+- **Client Progress Portal**: client portal with project phases, progress charts, documents and chat (PHP, MySQL).
+- **AI Video Generator**: tool that turns scripts and poems into videos automatically (Node.js, React).
+
+Most source code is private (client work and products in development).
+
+## Contact
+
+- Email: abbasi.aqib755@gmail.com
